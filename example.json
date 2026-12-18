@@ -1,0 +1,12 @@
+{
+  "payload": {
+    "status": "good",
+    "private": "omit"
+  },
+  "allowed_fields": [
+    "status"
+  ],
+  "max_depth": 2,
+  "max_items": 5,
+  "max_chars": 10
+}

@@ -1,0 +1,145 @@
+[
+  [
+    {
+      "payload": {
+        "status": "good",
+        "private": "omit"
+      },
+      "allowed_fields": [
+        "status"
+      ],
+      "max_depth": 2,
+      "max_items": 5,
+      "max_chars": 10
+    },
+    {
+      "projection": {
+        "status": "good"
+      },
+      "omissions": {
+        "fields": 1,
+        "items": 0,
+        "depth": 0,
+        "strings": 0
+      }
+    }
+  ],
+  [
+    {
+      "payload": {
+        "status": "longer"
+      },
+      "allowed_fields": [
+        "status"
+      ],
+      "max_depth": 2,
+      "max_items": 5,
+      "max_chars": 3
+    },
+    {
+      "projection": {
+        "status": "lon"
+      },
+      "omissions": {
+        "fields": 0,
+        "items": 0,
+        "depth": 0,
+        "strings": 1
+      }
+    }
+  ],
+  [
+    {
+      "payload": {
+        "status": [
+          1,
+          2,
+          3
+        ]
+      },
+      "allowed_fields": [
+        "status"
+      ],
+      "max_depth": 2,
+      "max_items": 2,
+      "max_chars": 10
+    },
+    {
+      "projection": {
+        "status": [
+          1,
+          2
+        ]
+      }
+    }
+  ],
+  [
+    {
+      "payload": {
+        "status": {
+          "value": 1
+        }
+      },
+      "allowed_fields": [
+        "status",
+        "value"
+      ],
+      "max_depth": 1,
+      "max_items": 5,
+      "max_chars": 10
+    },
+    {
+      "projection": {
+        "status": {
+          "value": null
+        }
+      }
+    }
+  ],
+  [
+    {
+      "payload": {
+        "b": 2,
+        "a": 1
+      },
+      "allowed_fields": [
+        "a",
+        "b"
+      ],
+      "max_depth": 2,
+      "max_items": 1,
+      "max_chars": 10
+    },
+    {
+      "projection": {
+        "a": 1
+      }
+    }
+  ],
+  [
+    {
+      "payload": [],
+      "allowed_fields": [
+        "status"
+      ],
+      "max_depth": 2,
+      "max_items": 2,
+      "max_chars": 10
+    },
+    null
+  ],
+  [
+    {
+      "payload": {
+        "status": 1
+      },
+      "allowed_fields": [
+        "status"
+      ],
+      "max_depth": 99,
+      "max_items": 2,
+      "max_chars": 10
+    },
+    null
+  ]
+]

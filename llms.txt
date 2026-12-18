@@ -1,0 +1,11 @@
+# Bounded Diagnostic Projection
+
+> Project a nested JSON diagnostic object through explicit field allowlists and structural bounds before sending it to an advisory system.
+
+- README.md: interface and limitations
+- core.py: pure evaluation function
+- example.json: synthetic input
+- cases.json: contract fixtures
+- test_core.py: local tests
+
+No execution or publication authority is granted. Allowlisting and bounds are not complete anonymization. Do not include secrets or untrusted text; dropped fields are omitted, not hashed.
